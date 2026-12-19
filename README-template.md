@@ -1,23 +1,20 @@
 # Frontend Mentor - Chat app CSS illustration solution
 
-This is a solution to the [Chat app CSS illustration challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/chat-app-css-illustration-O5auMkFqY). Frontend Mentor challenges help you improve your coding skills by building realistic projects. 
+This is a solution to the [Chat app CSS illustration challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/chat-app-css-illustration-O5auMkFqY). Frontend Mentor challenges help you improve your coding skills by building realistic projects.
 
 ## Table of contents
 
 - [Overview](#overview)
   - [The challenge](#the-challenge)
-  - [Screenshot](#screenshot)
   - [Links](#links)
 - [My process](#my-process)
   - [Built with](#built-with)
   - [What I learned](#what-i-learned)
   - [Continued development](#continued-development)
   - [Useful resources](#useful-resources)
-  - [AI Collaboration](#ai-collaboration)
 - [Author](#author)
-- [Acknowledgments](#acknowledgments)
 
-
+## Overview
 
 ### The challenge
 
@@ -27,11 +24,10 @@ Users should be able to:
 - **Bonus**: See the chat interface animate on the initial load
 
 
-
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [GitHub Repository](https://github.com/rubi-cyber313/Chat-app-CSS-illustration)
+- Live Site URL: [Live Demo](https://rubi-cyber313.github.io/Chat-app-CSS-illustration/)
 
 ## My process
 
@@ -40,38 +36,30 @@ Users should be able to:
 - Semantic HTML5 markup
 - CSS custom properties
 - Flexbox
-- CSS Grid
-- Mobile-first workflow
-- [React](https://reactjs.org/) - JS library
-- [Next.js](https://nextjs.org/) - React framework
-- [Styled Components](https://styled-components.com/) - For styles
+- Responsive design (Desktop & Mobile views)
+- CSS Media Queries
+- `clamp()`, `vw`, and `vh` units for fluid sizing
 
-**Note: These are just examples. Delete this note and replace the list above with your own choices**
+### What I learned
 
+While building this project, I learned how to create complex decorative background shapes using pure CSS without relying on images. The main challenge was keeping the curved purple and light-grey background shapes responsive across different screen sizes.
 
-
-If you want more help with writing markdown, we'd recommend checking out [The Markdown Guide](https://www.markdownguide.org/) to learn more.
-
-**Note: Delete this note and the content within this section and replace with your own learnings.**
+Instead of using fixed pixel values (`px`), I learned to use `clamp()`, viewport units (`vw`, `vh`), so the shapes scale smoothly and keep their pill/curved look on both mobile and desktop screens.
 
 ### Continued development
 
-Use this section to outline areas that you want to continue focusing on in future projects. These could be concepts you're still not completely comfortable with or techniques you found useful that you want to refine and perfect.
+In future projects, I want to continue practicing:
 
+- Making layouts smoothly responsive using modern CSS functions like `clamp()`
+- Building cleaner, reusable CSS structures
+- Adding subtle CSS animations for better user experience
 
 ### Useful resources
 
-- [Example resource 1](https://www.example.com) - This helped me for XYZ reason. I really liked this pattern and will use it going forward.
-- [Example resource 2](https://www.example.com) - This is an amazing article which helped me finally understand XYZ. I'd recommend it to anyone still learning this concept.
-
-
-
-
+- [MDN Web Docs - CSS border-radius](https://developer.mozilla.org/en-US/docs/Web/CSS/border-radius) - Helped me understand how to create consistent rounded pill shapes.
+- [MDN Web Docs - clamp()](https://developer.mozilla.org/en-US/docs/Web/CSS/clamp) - Useful for making element widths responsive between a minimum and maximum size.
 
 ## Author
 
-- Website - [Add your name here](https://www.your-site.com)
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
-- Twitter - [@yourusername](https://www.twitter.com/yourusername)
-
-
+- Frontend Mentor - [@rubi-cyber313](https://www.frontendmentor.io/profile/rubi-cyber313)
+- GitHub - [@rubi-cyber313](https://github.com/rubi-cyber313)
