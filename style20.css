@@ -232,14 +232,6 @@ main>section:first-of-type figure {
   justify-content: end;
   gap: .5rem;
 }
-
-main>section:first-of-type figure img {
-  width: 2.5rem;
-  height: 2.5rem;
-  border-radius: .5rem;
-  object-fit: cover;
-}
-
 main>section:first-of-type figcaption {
   grid-column: 1 / -1;
   padding: .4375rem .5rem;
@@ -250,7 +242,12 @@ main>section:first-of-type figcaption {
   line-height: 1.45;
   box-shadow: 0 .1875rem .5rem rgba(62, 39, 83, 0.08);
 }
-
+main>section:first-of-type figure img {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: .5rem;
+  object-fit: cover;
+}
 main>section:first-of-type form {
   display: grid;
   gap: .5rem;
